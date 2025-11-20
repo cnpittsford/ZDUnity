@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: 19ecd8cbefeeac542923f28e10379fb2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - CapsuleColliderPlayer: {instanceID: 0}
+  - fridgeOpened: {fileID: 21300000, guid: 27f50a494a10674478828f6b60ed71f0, type: 3}
+  - fridgeClosed: {fileID: 21300000, guid: fd4b44ca9027b3343b5106ae18bd544c, type: 3}
+  - Sushi: {fileID: 21300000, guid: f25c3831456f7e04cb1a52fa0a8187f5, type: 3}
+  - Apple: {fileID: 21300000, guid: 61d01e8616313344b978a6518fd86ed6, type: 3}
+  - Potato: {fileID: 21300000, guid: 7dd21f826a119274bb085376073e5cbd, type: 3}
+  - Eggs: {fileID: 21300000, guid: 9eaa6d95a1d94ed41866b52732c3f08b, type: 3}
+  - Bacon: {fileID: 21300000, guid: 0b9e159b363a1ff4f8982693963e393d, type: 3}
+  - Steak: {fileID: 21300000, guid: 2d32f96b28dc0d9479129a87f6fcc318, type: 3}
+  - Fish: {fileID: 21300000, guid: 9008780582d3efe4fb4acfc2a510a77d, type: 3}
+  - Cheese: {fileID: 21300000, guid: 31ce55c2474361d4fab07984f18f9145, type: 3}
+  - Chicken: {fileID: 21300000, guid: 87b0be14180e9be4681e14b64915d462, type: 3}
+  - Bread: {fileID: 21300000, guid: c728868677dfad541b6543a1f2aec055, type: 3}
+  - PepperRed: {fileID: 21300000, guid: 0699585d82b9b5f49bee6abb309077c4, type: 3}
+  - Tomato: {fileID: 21300000, guid: bd166eb19a3cbf24194aec06da39cf2e, type: 3}
+  - Pickle: {fileID: 21300000, guid: efbc17b8f11b78741a175aed000fee64, type: 3}
+  - Pepperoni: {fileID: 21300000, guid: dfd48ca86c0710d45ac96a8fb08b8ce3, type: 3}
+  - fridgeObject: {fileID: 6213944032154714859, guid: fa0ddae9c46784046867b36179c1d170, type: 3}
+  - LeftHand: {instanceID: 0}
+  - RightHand: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
